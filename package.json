@@ -1,0 +1,9 @@
+{
+  "name": "tarefa-ai-privacy-policy",
+  "version": "1.0.0",
+  "description": "Privacy Policy for Tarefa AI App",
+  "private": false,
+  "scripts": {
+    "build": "echo 'No build needed - static HTML'"
+  }
+}
